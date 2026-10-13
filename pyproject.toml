@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pymlkit"
+version = "0.1.0"
+description = "Small machine learning implementations in Python and NumPy"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+bench = ["scikit-learn>=1.8,<2", "psutil>=5.9", "threadpoolctl>=3"]
+api = ["fastapi>=0.115,<1", "uvicorn>=0.30", "httpx>=0.27"]
+docs = ["mkdocs>=1.6,<2", "mkdocs-material>=9.5,<10", "pymdown-extensions>=10", "matplotlib>=3.8"]
+examples = ["jupyterlab>=4", "nbclient>=0.10", "matplotlib>=3.8"]
+
+[tool.setuptools.packages.find]
+include = ["pymlkit*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]

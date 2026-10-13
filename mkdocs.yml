@@ -1,0 +1,44 @@
+site_name: PyMLKit — implementation notes
+site_description: Derivations, contracts, complexity, and measured comparisons for a NumPy ML library.
+site_url: ''
+theme:
+  name: material
+  palette:
+    scheme: slate
+    primary: brown
+    accent: orange
+  features:
+    - navigation.sections
+    - content.code.copy
+nav:
+  - Start here: index.md
+  - Setup: getting-started.md
+  - Algorithms:
+    - Linear regression: algorithms/linear-regression.md
+    - Logistic regression: algorithms/logistic-regression.md
+    - KNN: algorithms/knn.md
+    - Decision tree: algorithms/decision-tree.md
+    - Random forest: algorithms/random-forest.md
+    - KMeans: algorithms/kmeans.md
+    - PCA: algorithms/pca.md
+  - Preprocessing: preprocessing.md
+  - Metrics: metrics.md
+  - Optimizers: optimization.md
+  - Benchmark method: benchmarking.md
+  - API and frontend: application.md
+  - Verification: verification.md
+  - Review and commits: commit-plan.md
+markdown_extensions:
+  - admonition
+  - tables
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.arithmatex:
+      generic: true
+extra_css:
+  - assets/katex/katex.min.css
+extra_javascript:
+  - assets/katex/katex.min.js
+  - assets/katex/auto-render.min.js
+  - javascripts/katex.js
