@@ -27,7 +27,6 @@ nav:
   - Benchmark method: benchmarking.md
   - API and frontend: application.md
   - Verification: verification.md
-  - Review and commits: commit-plan.md
 markdown_extensions:
   - admonition
   - tables
