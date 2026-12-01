@@ -1,6 +1,5 @@
 # PyMLKit
 
-[![CI](https://github.com/YOUR_USERNAME/PyMLKit/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/PyMLKit/actions/workflows/ci.yml)
 
 I built PyMLKit to work through the parts of machine learning that an estimator
 usually hides: the gradient, the split search, the empty cluster, and the covariance
