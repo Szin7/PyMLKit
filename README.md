@@ -11,8 +11,7 @@ The application lets me inspect those choices while a model trains. It uses Fast
 for inference and streamed training events, with a Next.js and Tailwind frontend.
 The visual design uses charcoal, copper, sage, and IBM Plex Sans/Mono.
 
-The CI badge is a repository placeholder. Replace `YOUR_USERNAME/PyMLKit` after
-pushing this source to your GitHub repository; it doesn't claim a remote CI run.
+Replace `Szin7/PyMLKit` after pushing this source to your GitHub repository; it doesn't claim a remote CI run.
 
 ![PyMLKit playground](docs/assets/screenshots/playground.png)
 
