@@ -8,9 +8,6 @@ against examples I can calculate by hand.
 
 The application lets me inspect those choices while a model trains. It uses FastAPI
 for inference and streamed training events, with a Next.js and Tailwind frontend.
-The visual design uses charcoal, copper, sage, and IBM Plex Sans/Mono.
-
-Replace `Szin7/PyMLKit` after pushing this source to your GitHub repository; it doesn't claim a remote CI run.
 
 ![PyMLKit playground](docs/assets/screenshots/playground.png)
 
@@ -209,13 +206,6 @@ GitHub Actions runs Python tests/Ruff and frontend lint/build on pushes and pull
 requests. The Pages workflow builds and deploys the Material documentation on
 `main`. After creating the repository, select **GitHub Actions** as the Pages source.
 No hosted site or GitHub run is claimed by this source bundle.
-
-## Review order
-
-[The 24-commit review plan](docs/commit-plan.md) lists small changes and their files.
-It's a suggested staging sequence, not manufactured commit history. I would review
-the gradient derivations first, then the Gini sweep, covariance eigendecomposition,
-and KMeans convergence before changing those implementations.
 
 ## What I'd add next
 
