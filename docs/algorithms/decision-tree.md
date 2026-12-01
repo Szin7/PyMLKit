@@ -46,6 +46,4 @@ splits, exercise XOR, check constraints, and probe adjacent floating-point thres
 
 ## Measured comparison
 
-![Recorded benchmark comparison](../assets/benchmarks/decision-tree.png)
-
 See the [benchmark protocol](../benchmarking.md) for dataset subsets, solver differences, units, memory sampling, and single-run limitations.
